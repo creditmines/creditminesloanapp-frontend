@@ -1,0 +1,65 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { color: #333; line-height: 1.6; }
+
+/* Header */
+header { background: #0a1f44; padding: 15px 40px; position: sticky; top: 0; z-index: 100; }
+nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.logo { color: #fff; font-size: 24px; font-weight: bold; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav ul a { color: #fff; text-decoration: none; }
+nav ul a:hover { color: #ff6b00; }
+
+/* Buttons */
+.btn, .btn-primary {
+  background: #ff6b00; color: #fff; padding: 10px 20px;
+  border: none; border-radius: 5px; cursor: pointer;
+  text-decoration: none; display: inline-block; font-size: 16px;
+}
+.btn-primary:hover { background: #e55f00; }
+
+/* Hero */
+.hero { text-align: center; padding: 80px 20px; background: linear-gradient(135deg, #0a1f44, #1e3a8a); color: #fff; }
+.hero h1 { font-size: 42px; margin-bottom: 15px; }
+.hero p { font-size: 18px; margin-bottom: 25px; }
+.trust { font-size: 14px; margin-top: 20px; opacity: 0.8; }
+
+/* Features */
+.features { padding: 60px 40px; text-align: center; }
+.features h2 { font-size: 32px; margin-bottom: 30px; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { background: #f4f4f4; padding: 30px; border-radius: 10px; }
+.card span { font-size: 36px; }
+.card h3 { margin: 10px 0; color: #0a1f44; }
+
+/* How It Works */
+.how-it-works { padding: 60px 40px; text-align: center; background: #f9f9f9; }
+.steps { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 30px; }
+.step span { display: inline-block; width: 50px; height: 50px; line-height: 50px; background: #ff6b00; color: #fff; border-radius: 50%; font-size: 22px; font-weight: bold; }
+.step p { margin-top: 10px; font-weight: bold; }
+
+/* Eligibility */
+.eligibility { padding: 60px 40px; text-align: center; }
+.eligibility form { margin-top: 20px; }
+.eligibility input { padding: 12px; margin: 5px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+#result { margin-top: 20px; font-weight: bold; font-size: 18px; }
+
+/* Support */
+.support, .support-page { padding: 60px 40px; text-align: center; }
+.support-links { display: flex; justify-content: center; gap: 20px; margin: 25px 0; flex-wrap: wrap; }
+.support-links a { padding: 12px 25px; background: #0a1f44; color: #fff; text-decoration: none; border-radius: 5px; }
+.support-links a:hover { background: #ff6b00; }
+
+/* Ticket Form */
+.ticket-form { max-width: 500px; margin: 20px auto; display: flex; flex-direction: column; gap: 10px; }
+.ticket-form input, .ticket-form textarea { padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+.ticket-form textarea { height: 120px; }
+.note { color: gray; font-size: 14px; margin-top: 15px; }
+
+/* Footer */
+footer { background: #0a1f44; color: #fff; text-align: center; padding: 20px; }
+
+/* Mobile */
+@media (max-width: 600px) {
+  nav ul { display: none; }
+  .hero h1 { font-size: 28px; }
+}
